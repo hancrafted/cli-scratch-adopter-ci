@@ -2,5 +2,43 @@
   "name": "scratch-adopter",
   "version": "0.0.0",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint --type-aware .",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "test:live": "vitest run --config vitest.live.config.ts",
+    "knip": "knip",
+    "boundaries": "fallow dead-code",
+    "test:mutation": "hancrafted verify mutation",
+    "check:docs": "hancrafted markdown check && hancrafted markdown check --root .archgate --config .archgate/markdown-harness.config.yaml && hancrafted markdown check --each skills && hancrafted markdown check --root docs/agents/skill-home/learnings/drive --config .agents/skills/learnings/markdown-harness.config.yaml && node .agents/skills/learnings/scripts/learnings.ts check",
+    "verify": "hancrafted verify all",
+    "verify:quick": "hancrafted verify quick",
+    "verify:commit": "hancrafted verify commit",
+    "verify:push": "hancrafted verify push",
+    "prepare": "husky",
+    "eval": "hancrafted eval"
+  },
+  "engines": {
+    "node": ">=24 <25 || >=26"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "~5.1.2",
+    "archgate": "~0.62.0",
+    "fallow": "~3.51.0",
+    "fallow-type-aware": "~3.51.0",
+    "husky": "~9.1.7",
+    "knip": "~6.56.2",
+    "lint-staged": "~17.7.0",
+    "oxfmt": "~0.83.0",
+    "oxlint": "~1.98.0",
+    "oxlint-tsgolint": "~7.1.2000",
+    "promptfoo": "~0.127.0",
+    "typescript": "~7.1.2",
+    "vite": "~8.4.4",
+    "vitest": "~5.1.2",
+    "yaml": "~2.9.1"
+  }
 }

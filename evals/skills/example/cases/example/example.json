@@ -1,0 +1,22 @@
+[
+  {
+    "description": "EX01 · echo: the reply carries the message",
+    "vars": {
+      "message": "say hello"
+    },
+    "assert": [
+      {
+        "type": "javascript",
+        "value": "file://graders/code/echoes-the-message/grade.ts",
+        "config": {
+          "text": "say hello"
+        }
+      }
+    ],
+    "metadata": {
+      "id": "EX01",
+      "suite": "example",
+      "why": "Shows a case, a grader and the stand-in agent working end to end."
+    }
+  }
+]
