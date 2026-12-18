@@ -284,7 +284,7 @@
       "policy": "tool"
     },
     "file:evals/harness/README.md": {
-      "digest": "sha256:a44d9f4f80a152747bf4a9f54e17aa61994047cbc63960b6ebcdfcac1fd1438e",
+      "digest": "sha256:c4c6d57c1b0513df39b7d57d9ea7b4393a5c34ab9993da501135724540ca68b5",
       "policy": "tool"
     },
     "file:evals/harness/graders/code/ends-with-line-containing/examples/marks-an-earlier-line.md": {
@@ -520,7 +520,7 @@
       "policy": "union"
     },
     "json:package.json#/devDependencies/promptfoo": {
-      "digest": "sha256:f187a620da50b92d7a83ba6f2157746429af52c21ed63187a1c5036dd64c8e31",
+      "digest": "sha256:2bda498892a104df5e8831ec16f7999b74b0aa8c89a22d376adb408394778170",
       "policy": "tool"
     },
     "json:package.json#/devDependencies/typescript": {

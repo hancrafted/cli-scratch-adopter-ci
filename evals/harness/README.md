@@ -9,4 +9,4 @@
 - `graders/code/ends-with-line-containing/grade.ts`: a grader the refine suite shares.
 - `human-rating.md`: how to rate a human grader in promptfoo's viewer.
 
-promptfoo is pinned to ~0.127.0. npm audit reports advisories in its dependency tree, and npm warns that its esbuild and fsevents install scripts are not covered by allowScripts.
+promptfoo is pinned to ~0.128.0. npm warns that its esbuild and fsevents install scripts are not covered by allowScripts.
